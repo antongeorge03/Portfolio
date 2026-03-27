@@ -1,0 +1,6 @@
+/* Scoped component styles can go here or inline/modules. We use index.css for global UI toolkit. */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
